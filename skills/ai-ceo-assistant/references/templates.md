@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI CEO Assistant
+# Templates & Worked Example - AI CEO Assistant
 
 Tài liệu này cung cấp các mẫu chuẩn điều hành (copy-ready) và 1 ví dụ thực tế bằng tiếng Việt cho skill **AI CEO Assistant**.
 
@@ -7,7 +7,7 @@ Tài liệu này cung cấp các mẫu chuẩn điều hành (copy-ready) và 1 
 ## Template 1: Executive Weekly Briefing & OKR RAG Tracker
 
 ```markdown
-## EXECUTIVE BRIEFING — Tuần [Số] ([Ngày] – [Ngày])
+## EXECUTIVE BRIEFING - Tuần [Số] ([Ngày] - [Ngày])
 
 ### 1. Điểm sáng (Top Wins)
 - [Win 1: Số liệu cụ thể + tác động]
@@ -33,8 +33,8 @@ Tài liệu này cung cấp các mẫu chuẩn điều hành (copy-ready) và 1 
 ## DECISION MEMO #[Số]: [Tiêu đề quyết định ngắn gọn]
 - **Context (Bối cảnh)**: [Vấn đề là gì, dữ liệu liên quan, tại sao phải quyết ngay?]
 - **Options (Các phương án)**:
-  1. *Phương án A*: [Mô tả] — **Trade-offs**: [Chi phí / Rủi ro / Thời gian]
-  2. *Phương án B*: [Mô tả] — **Trade-offs**: [Chi phí / Rủi ro / Thời gian]
+  1. *Phương án A*: [Mô tả] - **Trade-offs**: [Chi phí / Rủi ro / Thời gian]
+  2. *Phương án B*: [Mô tả] - **Trade-offs**: [Chi phí / Rủi ro / Thời gian]
 - **Recommendation (Khuyến nghị)**: Chọn **Phương án [A/B]** vì [lý do cốt lõi].
 - **Owner (DRI)**: [Tên / Chức danh] | **Decision Deadline**: [Ngày/Giờ]
 
@@ -63,8 +63,8 @@ Tài liệu này cung cấp các mẫu chuẩn điều hành (copy-ready) và 1 
   - *Recommendation*: Chọn **Phương án A** để bảo vệ xếp hạng gian hàng TMĐT và tránh lãng phí tiền ads.
   - *Owner*: Giám đốc Chuỗi cung ứng (Anh Minh) | *Deadline*: Chốt trước 16:00 hôm nay.
 - **Board/Leadership Meeting Prep (3 câu hỏi phản biện cho CEO)**:
-  1. "Tại sao hệ thống cảnh báo tồn kho 14 ngày không kích hoạt đặt bao bì sớm hơn — lỗ hổng nằm ở quy trình hay dữ liệu?"
+  1. "Tại sao hệ thống cảnh báo tồn kho 14 ngày không kích hoạt đặt bao bì sớm hơn - lỗ hổng nằm ở quy trình hay dữ liệu?"
   2. "Nếu điều chuyển 3.000 SP từ miền Trung, kịch bản bù đắp doanh số GT cuối tháng là gì?"
 - **Delegation Matrix**:
-  - *Điều chuyển kho & điều chỉnh ads*: Anh Minh (DRI) — Hoàn tất xuất kho trong 24h — Check-in 09:00 ngày mai.
-  - *Làm việc với NCC bao bì mới dự phòng*: Chị Lan (Thu mua) — Có 2 báo giá dự phòng đạt chuẩn — Deadline Thứ 6 tuần này.
+  - *Điều chuyển kho & điều chỉnh ads*: Anh Minh (DRI) - Hoàn tất xuất kho trong 24h - Check-in 09:00 ngày mai.
+  - *Làm việc với NCC bao bì mới dự phòng*: Chị Lan (Thu mua) - Có 2 báo giá dự phòng đạt chuẩn - Deadline Thứ 6 tuần này.

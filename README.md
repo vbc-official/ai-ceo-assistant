@@ -1,6 +1,6 @@
-# AI CEO Assistant (`AI-47`)
+# AI CEO Assistant
 
-> **Tổng hợp báo cáo và việc cần quyết định.** — Dành cho **Chủ doanh nghiệp** | Phân nhóm: **Ưu tiên #10 (AI Business Assistant)** | Danh mục: `New Skills, Business`
+> **Tổng hợp báo cáo và việc cần quyết định.** - Dành cho **Chủ doanh nghiệp** | Phân nhóm: **Ưu tiên #10 (AI Business Assistant)** | Danh mục: `New Skills, Business`
 
 Tổng hợp báo cáo và việc cần quyết định.
 
@@ -24,8 +24,8 @@ Tổng hợp báo cáo và việc cần quyết định.
 
 ## Tài liệu bên trong
 
-- [skills/ai-ceo-assistant/SKILL.md](./skills/ai-ceo-assistant/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-ceo-assistant/references/templates.md](./skills/ai-ceo-assistant/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-ceo-assistant/SKILL.md](./skills/ai-ceo-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-ceo-assistant/references/templates.md](./skills/ai-ceo-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-ceo-assistant/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
