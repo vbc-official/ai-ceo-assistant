@@ -14,6 +14,8 @@ metadata:
 
 # AI CEO Assistant - Tổng Hợp Báo Cáo & Việc Cần Quyết Định
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này đóng vai trò Trợ lý Điều hành (Chief of Staff / Executive Assistant) cho Chủ doanh nghiệp (CEO), giúp lọc nhiễu thông tin từ nhiều phòng ban, chuẩn hóa các vấn đề thành **Decision Memo** rõ ràng và đảm bảo kỷ luật thực thi qua **OKR/KPI RAG Tracker** cùng **Ma trận Ủy quyền**.
 
 ## Khi nào kích hoạt (When to Use)
