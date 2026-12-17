@@ -46,6 +46,29 @@ Copy `skills/ai-ceo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/skil
 
 ---
 
+## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+
+1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-ceo-assistant/SKILL.md` and bilingual templates in `skills/ai-ceo-assistant/references/templates.md`.
+2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
+
+### Sample Prompts / Câu lệnh mẫu
+- *"Cần tổng hợp nhiều báo cáo rời rạc (Sales, Marketing, Tài chính, Vận hành, Nhân sự) thành Executive Daily/Weekly Briefing"*
+- *"Đứng trước các lựa chọn chiến lược/vận hành cần lập Decision Memo (Bối cảnh, Phương án, Đánh đổi, Khuyến nghị, Người chịu trách nhiệm, Hạn chót)"*
+- *"Muốn rà soát tiến độ OKR/KPI theo trạng thái Red-Amber-Green (RAG) và xác định nút thắt cần CEO can thiệp"*
+
+## Multi-Language CLI Runners (`scripts/`)
+
+| Language | File | Sample Commands |
+| :--- | :--- | :--- |
+| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
+| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
+| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
+| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
+| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
+
+---
+
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
