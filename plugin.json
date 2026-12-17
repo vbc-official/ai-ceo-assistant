@@ -1,0 +1,18 @@
+{
+  "name": "ai-ceo-assistant",
+  "displayName": "AI CEO Assistant (AI-47) — Tổng hợp báo cáo và việc cần quyết định",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-ceo-assistant",
+  "homepage": "https://github.com/vbc-official/ai-ceo-assistant",
+  "description": "Tổng hợp báo cáo và việc cần quyết định. Dành cho Chủ doanh nghiệp.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Cần tổng hợp nhiều báo cáo rời rạc (Sales, Marketing, Tài chính, Vận hành, Nhân sự) thành Executive Daily/Weekly Briefing",
+    "Đứng trước các lựa chọn chiến lược/vận hành cần lập Decision Memo (Bối cảnh, Phương án, Đánh đổi, Khuyến nghị, Người chịu trách nhiệm, Hạn chót)",
+    "Muốn rà soát tiến độ OKR/KPI theo trạng thái Red-Amber-Green (RAG) và xác định nút thắt cần CEO can thiệp"
+  ]
+}
