@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-ceo-assistant",
-  "homepage": "https://github.com/vbc-official/ai-ceo-assistant",
+  "homepage": "https://github.com/vbc-official",
   "description": "Synthesize executive briefings and decision memos. Tổng hợp báo cáo và việc cần quyết định. Target: Business Owners / Chủ doanh nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

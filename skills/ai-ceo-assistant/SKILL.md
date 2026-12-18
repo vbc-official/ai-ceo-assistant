@@ -1,15 +1,7 @@
 ---
 name: ai-ceo-assistant
-description: "Tổng hợp báo cáo điều hành, theo dõi OKR/KPI theo trạng thái RAG và chuẩn bị Decision Memo cho chủ doanh nghiệp. Kích hoạt khi CEO cần bản tin ngày/tuần, hồ sơ ra quyết định, chuẩn bị họp HĐQT/Ban điều hành hoặc ma trận ủy quyền theo dõi."
-metadata:
-  code: "AI-47"
-  title: "AI CEO Assistant"
-  group: "Có thể thu phí"
-  priority: 10
-  target_users: "Chủ doanh nghiệp"
-  score: null
-  menu_categories: ["New Skills", "Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI CEO Assistant: Tổng hợp báo cáo điều hành, theo dõi OKR/KPI theo trạng thái RAG và chuẩn bị Decision Memo cho chủ doanh nghiệp. Kích hoạt khi CEO cần bản tin ngày/tuần, hồ sơ ra quyết định, chuẩn bị họp HĐQT/Ban điều hành hoặc ma trận ủy quyền theo dõi.
 ---
 
 # AI CEO Assistant - Tổng Hợp Báo Cáo & Việc Cần Quyết Định
