@@ -1,7 +1,7 @@
 ---
 name: ai-ceo-assistant
 description: >-
-  Use when applying AI CEO Assistant: Tổng hợp báo cáo điều hành, theo dõi OKR/KPI theo trạng thái RAG và chuẩn bị Decision Memo cho chủ doanh nghiệp. Kích hoạt khi CEO cần bản tin ngày/tuần, hồ sơ ra quyết định, chuẩn bị họp HĐQT/Ban điều hành hoặc ma trận ủy quyền theo dõi.
+  Use when you need to synthesize executive briefings and decision memos | Kích hoạt khi cần tổng hợp báo cáo và việc cần quyết định.
 ---
 
 # AI CEO Assistant - Tổng Hợp Báo Cáo & Việc Cần Quyết Định

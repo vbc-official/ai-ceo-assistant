@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-ceo-assistant",
   "homepage": "https://github.com/vbc-official",
-  "description": "Synthesize executive briefings and decision memos. Tổng hợp báo cáo và việc cần quyết định. Target: Business Owners / Chủ doanh nghiệp.",
+  "description": "Synthesize executive briefings and decision memos | Tổng hợp báo cáo và việc cần quyết định",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần tổng hợp nhiều báo cáo rời rạc (Sales, Marketing, Tài chính, Vận hành, Nhân sự) thành Executive Daily/Weekly Briefing",

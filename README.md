@@ -56,6 +56,14 @@ Copy `skills/ai-ceo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Đứng trước các lựa chọn chiến lược/vận hành cần lập Decision Memo (Bối cảnh, Phương án, Đánh đổi, Khuyến nghị, Người chịu trách nhiệm, Hạn chót)"*
 - *"Muốn rà soát tiến độ OKR/KPI theo trạng thái Red-Amber-Green (RAG) và xác định nút thắt cần CEO can thiệp"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Synthesize executive briefings and decision memos
+- **Target Audience:** Business Owners
+- **Operating Manual:** See [skills/ai-ceo-assistant/SKILL.md](./skills/ai-ceo-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-ceo-assistant to synthesize executive briefings and decision memos."*
+
 ---
 
 ## License / Giấy phép
